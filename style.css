@@ -1,0 +1,38 @@
+body{
+background-color: lavenderblush;
+color: black;
+font-family: Arial;
+direction: rtl;
+text-align: right;
+margin: 20px;
+line-height: 1.8;
+}
+h1{
+color:maroon ;
+text-align: center;
+}
+h2{
+    color:purple ;
+}
+h3{
+    color: maroon;
+}
+p{
+    font-size: 18px;
+}
+img{
+width:300px ;
+display: block;
+margin: auto;
+}
+th{
+background-color:mediumvioletred ;
+color: white;
+}
+th,td{
+border: 1px solid gray;
+padding: 10px;
+}
+
+
+
